@@ -1,0 +1,14 @@
+# Credentials
+.env
+
+# Generated data
+graph.json
+
+# Tools
+.venv/
+.claude/
+mise.toml
+
+# Python
+__pycache__/
+*.pyc
